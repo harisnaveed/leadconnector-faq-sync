@@ -1,0 +1,10 @@
+# Ignore timestamped backup files generated during downloads
+old_faqs_*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
